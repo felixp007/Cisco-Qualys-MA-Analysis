@@ -40,4 +40,4 @@ sensitivity analysis and acquisition financing.
 
 ## Tools
 
-Microsoft Excel and PowerPoint.
+Microsoft Excel
